@@ -7,7 +7,7 @@
       "id": 1,
       "title": "🎄 Christmas Special Giveaway Contest! 🎁",
       "description": "We're back and better than ever! We sincerely apologize for not being active lately. Melon Mods is now fully operational with exciting new features, and we're celebrating with a special Christmas Giveaway!",
-      "buttonType": 1,
+      "buttonType": 0,
       "showDetails": true,
       "date": "2025-12-25",
       "paragraphs": [
@@ -38,6 +38,10 @@
         {
           "subTitle": "Winner Announcement",
           "content": "Winners will be announced in the app on January 28th, 2026. Good luck to everyone, and happy holidays!"
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Google is not a sponsor of this contest and is not involved in it in any way."
         }
       ]
     }
